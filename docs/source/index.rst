@@ -28,6 +28,7 @@ provides are more detailed interface for all further guicontrol packages that su
 
    installation.rst
    topic_intro.rst
+   contrib.rst
    scenarios.rst
    features.rst
    examples.rst
